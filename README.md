@@ -1,5 +1,2 @@
-# asks\_lab1
-
+# asks_lab1
 Lab #1 for ASKS
-updated
-
